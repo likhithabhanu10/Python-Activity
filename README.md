@@ -3,7 +3,7 @@ Roll Number: N26V01A0066
 Roll Number: 26000436
 Section:1
 Branch: CSE
-Mail:likhithabhanu@gmail.com
+Mail:likhithabhanu10@gmail.com
 selected projects:
 1.Bank ATM 
 2.Restaurant Billing
